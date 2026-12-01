@@ -88,15 +88,15 @@ lema:        "Consistência transforma pequenas ações em grandes resultados ao
 | Projeto | O que é | Stack |
 |---|---|---|
 | 🐾 [**PetMatch AI**](https://github.com/Framos44/petfinder) | App web que ajuda a reencontrar animais perdidos comparando fotos com o modelo de IA **CLIP** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
-| 🌱 [**EcoRP**](https://github.com/Framos44/EcoRP) | Projeto web com foco ambiental em Ribeirão Preto | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| 🎓 [**Projeto Integrador**](https://github.com/Framos44/Projeto-Integrador) | Sistema web desenvolvido no projeto integrador da faculdade | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) |
+| ♻️ [**EcoRP**](https://github.com/Framos44/EcoRP) | App mobile para agendar a coleta de lixo eletrônico e mapear ecopontos com GPS e mapa | ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+| 📐 [**Projeto Integrador**](https://github.com/Framos44/Projeto-Integrador) | Plataforma para estudar equações de 1º a 3º grau, com exercícios por nível, calculadora e ranking | ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
 
 ---
 
 ### `> stack --list`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,arduino,python,php,js,ts,html,css,mysql&theme=dark" alt="Linguagens"/>
+  <img src="https://skillicons.dev/icons?i=cpp,arduino,python,php,js,ts,react,nodejs,html,css,mysql,postgres&theme=dark" alt="Linguagens"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=linux,windows,git,github,vscode&theme=dark" alt="Ferramentas"/>
 </p>
@@ -107,10 +107,6 @@ lema:        "Consistência transforma pequenas ações em grandes resultados ao
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Framos44&theme=tokyonight&hide_border=true&background=0d1117&ring=00b4d8&fire=00d4ff&currStreakLabel=00d4ff&locale=pt_BR" alt="GitHub Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Framos44&bg_color=0d1117&color=00d4ff&line=00b4d8&point=ffffff&area=true&area_color=00b4d8&hide_border=true&custom_title=Contribui%C3%A7%C3%B5es%20recentes" alt="Gráfico de contribuições" width="100%"/>
 </p>
 
 <!-- A cobrinha aparece depois que a Action "snake" rodar pela primeira vez -->
